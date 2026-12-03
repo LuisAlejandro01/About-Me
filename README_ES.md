@@ -16,6 +16,26 @@ Como AI Content Evaluator / Software Engineer for AI Models en [Alignerr](https:
 **De la IA a flujos de trabajo**
 Combino mi experiencia en automatización (Python, PowerShell, Bash, Git) con herramientas de IA para construir flujos repetibles que los equipos pueden reutilizar.
 
+Chatbot de consola con API de LLM (Groq)
+
+Chatbot de línea de comandos que conversa con un modelo de lenguaje de código abierto (familia Llama / gpt-oss) a través de la API de Groq, desarrollado en el nivel Avanzado de mi python-portfolio.
+
+Herramientas: Python 3, SDK de Groq (formato Chat Completions), python-dotenv
+Qué hace:
+Mantiene el historial completo de la conversación y lo reenvía en cada petición, porque la API no guarda estado
+Define el comportamiento del asistente con un system prompt
+Muestra la respuesta en vivo, fragmento por fragmento, conforme llega
+Maneja errores de la API (clave inválida, límite de uso) y acepta los comandos /reiniciar y /salir
+Aprendizaje: cómo funciona el estado de la conversación en las APIs de LLM, la estructura de prompts (roles system / user / assistant) y el manejo seguro de claves con variables de entorno.
+🛠️ Tecnologías
+Categoría	Herramientas
+Lenguajes	Python, Java, C++, HTML, CSS
+Herramientas	Git, Docker, Kubernetes, VS Code, Flask
+Cloud	Azure, Huawei Cloud, GCP (general), Microsoft 365
+Automatización	PowerShell, Python, Bash, Infraestructura como Código
+
+Link: https://github.com/LuisAlejandro01/python-portfolio/blob/main/03-avanzado/01_clon_chat_groq_ai.py
+
 ## 🛠️ Tecnologías
 
 | Categoría | Herramientas |

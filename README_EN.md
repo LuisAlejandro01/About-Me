@@ -16,6 +16,22 @@ As an AI Content Evaluator / Software Engineer for AI Models at [Alignerr](https
 **Turning AI into workflows**
 I combine my automation background (Python, PowerShell, Bash, Git) with AI tools to build repeatable workflows that teams can reuse.
 
+Featured AI project
+
+Console Chatbot with LLM API (Groq)
+
+A command-line chatbot that talks to an open-source language model (Llama / gpt-oss family) through the Groq API, built as part of the Advanced level of my python-portfolio.
+
+Tools used: Python 3, Groq SDK (Chat Completions format), python-dotenv
+What it does:
+Keeps the full conversation history and resends it on every request, since the API is stateless
+Defines the assistant's behavior with a system prompt
+Streams the response token by token as it arrives
+Handles API errors (invalid key, rate limits) and supports in-chat commands to reset the history and exit
+What I learned: how conversation state works with LLM APIs, prompt structure (system / user / assistant roles), and secure API key handling with environment variables.
+
+Link: https://github.com/LuisAlejandro01/python-portfolio/blob/main/03-avanzado/01_clon_chat_groq_ai.py
+
 ## 🛠️ Technologies
 
 | Category | Tools |
